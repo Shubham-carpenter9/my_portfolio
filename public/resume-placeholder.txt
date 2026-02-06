@@ -1,0 +1,5 @@
+# Resume Placeholder
+
+Place your resume PDF file here as `resume.pdf`
+
+This file will be downloaded when users click the "Download Resume" button in the Hero section.
